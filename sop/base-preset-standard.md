@@ -6,7 +6,7 @@ This standard applies to every new or rebuilt FDM print process preset. It defin
 
 ### What a Base Preset Is
 
-A base preset is the starting process profile for a specific printer and material combination. It is meant to be a safe, reliable configuration that produces a successful print without advanced tuning, and it serves as the parent for all further optimization, such as max flow rate tests and retraction calibration.
+A base preset is the starting filament profile for a specific printer and material combination. It is meant to be a safe, reliable configuration that produces a successful print without advanced tuning, and it serves as the parent for all further optimization, such as max flow rate tests and retraction calibration.
 
 ### Where Base Presets Come From
 

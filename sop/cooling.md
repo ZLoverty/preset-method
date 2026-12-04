@@ -7,7 +7,7 @@
 - Rigid plastics (PLA, PETG, ABS, PA, etc.)
 - Most FDM 3D printers
 
-![Cooling tower (fillet) model. Left: model preview in slicer; right: printed model for reference.](assets/cooling-abstract.png){height=3in}
+![Cooling tower (fillet) model. Left: model preview in slicer; right: printed model for reference.](assets/cooling-abstract.png){width=80%}
 
 ---
 
@@ -19,11 +19,11 @@
 ## Principle
 
 1. A 45° overhang pyramid printed at 50 mm/s is used to create a range of layer times. Fan power is then varied to find the minimum and maximum fan speeds and their corresponding layer times for the material.
-2. PLA (polylactic acid) is a semi-crystalline, low-glass-transition material ($T_g \approx 60^\circ C$). Unlike engineering plastics such as ABS or ASA, PLA needs rapid cooling after extrusion to solidify. Because PLA's $T_g$ is usually between 50 °C and 60 °C, insufficient cooling can soften the filament inside the heatbreak and cause a clog. At the same time, PLA keeps excellent interlayer bonding even with heavy cooling, so most manufacturers (including Bambu Lab) set the minimum fan speed to 100% or close to it by default. Therefore, cooling calibration for PLA only needs to find the maximum fan-speed threshold.
+2. PLA (polylactic acid) is a semi-crystalline, low-glass-transition material ($T_g \approx 60^\circ C$). Unlike engineering plastics such as ABS or ASA, PLA needs rapid cooling after extrusion to solidify. Because PLA's $T_g$ is usually between 50 °C and 60 °C, insufficient cooling can soften the filament inside the heatbreak and cause a clog. At the same time, PLA keeps excellent interlayer bonding even with heavy cooling, so most manufacturers (including Bambu Lab) set the minimum fan speed to 100% or close to it by default. Therefore, cooling calibration for PLA only needs to find the maximum fan-speed threshold ($Layer_{\text{max}}$).
 
 ## Variable Definitions
 
-![Cooling variable definitions.](assets\cooling_params_def.png)
+![Cooling variable definitions.](assets\cooling_params_def.png){width=80%}
 
 ## Preparation
 
@@ -34,9 +34,9 @@
 
 ### PLA / TPU Procedure
 
-1. **Model**: from **model library**, download the **cooling fillet** model.
-2. **Fan settings**: Fix the fan at **100%**, and set both the **maximum fan speed threshold** and the **minimum fan speed threshold** to 100%.
-3. **Preview check**: After slicing, confirm that the **fan**, **layer time**, and **temperature** settings match the intended values.
+1. **Model selection**: select the **100 cooling tower** model in **all-in-one.3mf**.
+2. **Fan settings**: fix the fan at **100%** by setting both **maximum fan speed threshold** and **minimum fan speed threshold** to 100%.
+3. **Preview check**: slice the plate, confirm that the **fan**, **layer time**, and **temperature** settings match the intended values.
 4. **Observe and record**: find the **shortest printable layer time** that still prints without obvious curling (see example picture for reference), and record 
    - $Layer_{\text{max}} =$ shortest printable layer time
    - $Fan_{\text{max}} = 100\%$
@@ -45,33 +45,16 @@
 
 ### Non-PLA Procedure
 
-1. **Model**: from **model library**, download the **cooling fillet** model.
-2. **Fan settings**: fix the fan at **0%**, and set both the **maximum fan speed threshold** and the **minimum fan speed threshold** to 0%.
-3. **Preview check**: after slicing, confirm that the **fan**, **layer time**, and **temperature** settings match the intended values.
-4. **Observe and record**: find the shortest layer time $\tau$ that still prints without obvious curling.
-   - Case 1: If $\tau \le 6\,\text{s}$, record $Fan_{\text{max}} = 0\%$; $Fan_{\text{min}} = 0\%$; $Layer_{\text{min}} = 6\,\text{s}$ (standard value); $Layer_{\text{max}} = 100\,\text{s}$ (complete);
-   - Case 2: If $\tau > 6\,\text{s}$, record $Layer_{\text{min}}=\tau$, with $Fan_{\text{min}} = 0\%$;
-   - Case 3: If no $\tau$ is found, it means the material requires active cooling. Increase the fan in 10% steps until a $\tau$ is found. Record $Layer_{\text{min}}=\tau$, with $Fan_{\text{min}} =$ the corresponding fan speed.
-
-5. **Find fan max and layer time max**: if the previous step ends in case 2 or case 3, keep increasing the fan in 10% steps, find the lowest fan speed that can print a **6 s layer time**. Record $Layer_{\text{max}} = 6\,\text{s}$ and $Fan_{\text{max}} =$ the corresponding fan speed.
+1. **Model selection**: select the **15-6 cooling tower** model in **all-in-one.3mf**.
+2. **Preview check**: slice the plate, confirm that the **fan**, **layer time**, and **temperature** settings match the intended values. Fan speed should change every 25 layers. From bottom to top, the speed is 30, 20, 10, 0, 100, 80, 60, 50, 40, 30, 20 (11 steps in total).
+3. **Observe and record**: the layer time is 15 seconds for the bottom 4 steps, and 6 seconds for the rest steps (the reason the model is named 15-6 cooling tower). Record:
+   - $Layer_{\text{min}} = 15 \,\text{s}$ (standard value)
+   - $Fan_{\text{min}}$ = the minimum fan speed that prints without obvious curling for the bottom 4 steps
+   - $Layer_{\text{max}} = 6 \,\text{s}$ (standard value)
+   - $Fan_{\text{min}}$ = the minimum fan speed that prints without obvious curling for the top 7 steps
 
 ## Process record
 
 Mark fan speed at the bottom of each cooling tower printed. On each tower, mark the smallest printable layer. Put all printed towers together and take a picture. The following is .
 
-![An example of a good cooling process record picture.](assets/cooling-record.png){height=3in}
-
----
-
-## Notes
-
-- Make sure the test conditions match the actual printer and material used.
-- Change one variable at a time (fan speed or layer time).
-- Keep raw data and conclusions well organized for traceability and profile deployment.
-- Use the results to optimize slicer fan parameters and layer-time strategy.
-
-## Why 6 Seconds? (Background)
-
-- Most test models reach a **shortest layer time of about 2 s** (for example, the boat chimney and the sharp tower in the comprehensive model).
-- When **slow print for better cooling** is enabled, print speed is clamped to the **minimum print speed** (typically 10 mm/s), which stretches a 2 s layer to about 6 s.
-- Therefore, **6 s is used as the acceptable shortest-layer-time benchmark** in this workflow.
+![An example of a good cooling process record picture.](assets/cooling-record.png){width=80%}

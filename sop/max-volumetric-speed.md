@@ -6,7 +6,7 @@
 - Most 3D printers
 - Printers with Sparse infill acceleration $\ge 3000\;\text{mm/s}^2$
 
-![Max volumetric speed test model slicer previews.](assets/mvs-ga.png){height=3in}
+![Max volumetric speed test model slicer previews.](assets/mvs-ga.png){width=80%}
 
 ---
 
@@ -23,33 +23,33 @@ For flexible materials, the grid sparse infill method often over estimates the m
 ## Preparation
 
 1. Dry the filament thoroughly.
-2. In the slicer's process settings, confirm **Sparse infill acceleration** $\ge 3000\;\text{mm/s}^2$.
 2. Edit the filament profile:
    - Disable **Slow down for better cooling**.
-   - Set **Max volumetric speed** $= 500 \;\text{mm}^3\text{/s}$ to remove the slicer-side flow limit.
+   - Set **Max volumetric speed** $= 200 \;\text{mm}^3\text{/s}$ to remove the slicer-side flow limit.
    - Set **printing temperature** and **cooling parameters** according to the previous test results.
 
 ## Procedure
 
-1. **Model selection**: 
-   - Rigid materials: downlaod the **max-speed-rigid** model from the **model library**.
-   - Flexible materials: use the built-in **Max flowrate** model.
-2. **Slicer settings**:
-   - Disable **Slow down for better cooling**.
-   - Set **Max volumetric speed** $= 500 \;\text{mm}^3\text{/s}$ to remove the slicer-side flow limit.
-   - Set **printing temperature** and **cooling parameters** according to the previous test results.
-3. **Preview check**: After slicing, verify that 
-   - **temperature** and **print speed** match the intended values;
+### Non-flexible materials
+
+1. **Model selection**: select **max volumetric speed** model in **all-in-one.3mf**.
+2. **Preview check**: slice the plate, confirm that 
+   - **temperature**, **print speed** and **sparse infill line width**  match the intended values;
    - **infill** are set to grid, and that the **infill direction** is 90°.
-4. **Observe and record**: 
-   - Rigid materials: hold the printed sample up to a stable light source and examine the **internal crossing area** for light leaks. If light leaks through, mark that speed as NG.If no light leaks, mark it as G. The maximum speed that is G is taken as the max print speed. Convert the print speed to volumetric speed according to the *Volumetric Flow Calculation and Notes* section, and record the max volumetric speed.
-   - Flexible materials: examine the printed sample surface and locate the layer where transition from smooth to rough happens. Compute the volumetric speed at the transition, and mark the speed on the printed sample.
+4. **Observe and record**: hold the printed sample up to a stable light source and examine the **internal crossing area** for light leaks. If light leaks through, mark that speed as NG.If no light leaks, mark it as G. The maximum speed that is G is taken as the max print speed. Convert the print speed to volumetric speed according to the *Volumetric Flow Calculation and Notes* section, and record the max volumetric speed.
+
+
+### Flexible materials
+
+1. **Model selection**: use the built-in **Max flowrate** model.
+2. **Preview check**: slice the plate, confirm that **temperature**, **print speed** match the intended values.
+3. **Observe and record**: examine the printed sample surface and locate the layer where transition from smooth to rough happens. Compute the volumetric speed at the transition, and mark the speed on the printed sample.
 
 ## Process record
 
 The following pictures are examples of good max volumetric speed test process records. 
 
-![Process record example of max volumetric speed test.](assets/mvs-record.png){height=3in}
+![Process record example of max volumetric speed test.](assets/mvs-record.png){width=80%}
 
 ---
 

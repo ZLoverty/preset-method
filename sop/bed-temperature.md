@@ -5,7 +5,7 @@
 - Warp-prone engineering plastics (ABS, PA, PC, etc.)
 - All printers
 
-![Key-shaped model for bed temperature test. Top: model preview in slicer; bottom: curling at different bed temperatures.](assets/bed-temperature-abstract.png){height=3in}
+![Key-shaped model for bed temperature test. Top: model preview in slicer; bottom: curling at different bed temperatures.](assets/bed-temperature-abstract.png){width=80%}
 
 ---
 
@@ -26,12 +26,11 @@ A key-shaped model with a sharp tip is printed at different bed temperatures to 
 ## Preparation
 
 1. Dry the filament thoroughly.
-2. Download **key-warp** model from the **model library**.
 
 ## Procedure
 
-1. **Slicer settings**: set bed temperature to the lowest printable bed temperature, fan speed to 0, wall loops to 15, outer / inner wall speed to 100.
-2. **Preview check**: after slicing, confirm that the bed temperature, wall loops and speed settings match the intended values.
+1. **Model selection**: select the key model in **all-in-one.3mf**;
+2. **Preview check**: slice the plate, confirm that the bed temperature, wall loops and speed settings match the intended values.
 3. **Observe and record**
     - case 1: if the sharp tip does not curl up, record the current bed temperature as the bed temperature (complete);
     - case 2: if the sharp tip does curl up, record the current bed temperature as the candidate. Increase the bed temperature in steps of 10℃ and print the key model, until maximum printable bed temperature is reached. At each step:
