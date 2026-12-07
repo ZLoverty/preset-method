@@ -49,6 +49,27 @@ class P31Tests(unittest.TestCase):
         self.assertIn("messages", calls[0])
         self.assertEqual(calls[0]["response_format"]["type"], "json_object")
 
+    def test_chat_completions_normalizes_target_text_alias(self) -> None:
+        ast = {"blocks": [{"t": "Para", "c": [{"t": "Str", "c": "Set 220 C."}]}]}
+        jobs = plan_jobs(extract_segments(ast), TranslationMemory.empty(), Glossary("zh-CN", []))
+
+        def transport(request, timeout):
+            return FakeResponse({"choices": [{"message": {"content": json.dumps({
+                "schema_version": 1,
+                "translations": [{"job_id": jobs[0].job_id, "target_text": "设置 220 C。"}],
+            })}}]})
+
+        provider = OpenAIProvider(
+            model="deepseek-chat",
+            api_key="test",
+            endpoint="https://api.deepseek.com/v1/chat/completions",
+            prompt_path=Path("i18n/prompts/zh-CN-v1.txt"),
+            transport=transport,
+            max_retries=0,
+        )
+        candidates = provider.translate(jobs)
+        self.assertEqual(candidates[0].target, "设置 220 C。")
+
     def test_partition_and_resume_skip_completed_batch(self) -> None:
         ast = {"blocks": [{"t": "Para", "c": [{"t": "Str", "c": "Set 220 °C."}]}]}
         jobs = plan_jobs(extract_segments(ast), TranslationMemory.empty(), Glossary("zh-CN", []))

@@ -99,6 +99,20 @@ class CoreTests(unittest.TestCase):
         self.assertTrue(validate_translation(ast, translated, segments).ok)
         self.assertEqual(translated["blocks"][2]["c"][0]["c"][2][0], "assets/a.png")
 
+    def test_validation_allows_text_spacing_changes_around_math(self) -> None:
+        ast = ast_with_blocks({"t": "Para", "c": [
+            {"t": "Str", "c": "Set"},
+            {"t": "Space"},
+            {"t": "Math", "c": [{"t": "InlineMath"}, "x+y"]},
+            {"t": "Space"},
+            {"t": "Str", "c": "now."},
+        ]})
+        segments = extract_segments(ast)
+        translated = apply_translations(ast, segments, {
+            segments[0].segment_id: "设置 [[[p:0]]]。",
+        })
+        self.assertTrue(validate_translation(ast, translated, segments).ok)
+
     def test_unauthorized_text_change_is_rejected(self) -> None:
         ast = ast_with_blocks({"t": "Para", "c": [{"t": "Str", "c": "approved"}]}, {"t": "RawBlock", "c": ["latex", "\\text{outside}"]})
         segments = extract_segments(ast)

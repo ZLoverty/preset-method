@@ -30,6 +30,49 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_022a39760d4f30aa0e0b",
+      "language": "zh-CN",
+      "source_key": "sha256:a9f3ed72d1c493fb60bcb8b92558ec13dc38ad68718111c175b491296e2712ad",
+      "source": "[[[fmt:0]]]temperature[[[/fmt:0]]], [[[fmt:1]]]print speed[[[/fmt:1]]] and [[[fmt:2]]]sparse infill line width[[[/fmt:2]]] match the intended values;",
+      "target": "[[[fmt:0]]]温度[[[/fmt:0]]]、[[[fmt:1]]]打印速度[[[/fmt:1]]]和[[[fmt:2]]]稀疏填充线宽[[[/fmt:2]]]符合预期；",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-80728b06aff680076f9b",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:09Z",
+      "updated_at": "2026-12-04T08:25:09Z",
+      "reviewed_at": "2026-12-04T08:25:09Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_022fc744e7a3ac07d286",
       "language": "zh-CN",
       "source_key": "sha256:6fb889d8bc22e8308e08b811ea84f39b1841268eeef0ac3b44579ad16000a306",
@@ -165,6 +208,24 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_0653c1269a3aec8369ef",
+      "language": "zh-CN",
+      "source_key": "sha256:b33179913bc124da5946327f197a755c665aea9821e6bc867428b389182e692e",
+      "source": "Extrusion test result showing two patches. The left patch is labeled \"Optimal\" and has a smooth surface with no obvious defects. The right patch is labeled \"Too large\" and shows a larger extrusion shape with visible depressions.",
+      "target": "挤出测试结果，显示两个区块。左侧区块标注为“最佳”，表面光滑，无明显缺陷。右侧区块标注为“过大”，挤出形状更大，且有可见凹陷。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-7c8a29909007c57e3f5b",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T08:25:22Z",
+      "updated_at": "2026-12-04T08:25:22Z",
+      "reviewed_at": "2026-12-04T08:25:22Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_065aa49341216775892a",
       "language": "zh-CN",
       "source_key": "sha256:ee4b02c73572c9f3bf473e5d99e839afcf574b9a236a02a59f1dbe21152d7d12",
@@ -196,6 +257,47 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_07090f8fc8655256a339",
+      "language": "zh-CN",
+      "source_key": "sha256:a5d9de19ac0b217902a489835b593df67c9c2545497b49408cef1c4de239ff7f",
+      "source": "Set [[[fmt:0]]]Max volumetric speed[[[/fmt:0]]] [[[p:1]]] to remove the slicer-side flow limit.",
+      "target": "将[[[fmt:0]]]最大体积流速[[[/fmt:0]]][[[p:1]]]设为该值，以移除切片软件侧的流量限制。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-066e4b51d36258d1c288",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[p:1]]]",
+          "kind": "p",
+          "payload_hash": "659d2bd1917865d2c4274504ee6a32039ec9fbb9db085e7138ecf74274dc33b7",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "= 200 \\;\\text{mm}^3\\text{/s}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:46:55Z",
+      "updated_at": "2026-12-04T07:46:55Z",
+      "reviewed_at": "2026-12-04T07:46:55Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_083ad73ed661496f1cf0",
@@ -490,6 +592,41 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_0d621537d895208fdb4d",
+      "language": "zh-CN",
+      "source_key": "sha256:9b024cb3f89636005f3bf8a3a5fceeccaa97b279b604cc8f0438064787596d15",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: use the built-in [[[fmt:1]]]Max flowrate[[[/fmt:1]]] model.",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：使用内置的[[[fmt:1]]]Max flowrate[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-50d228d10cfe635fa7ae",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:21Z",
+      "updated_at": "2026-12-04T08:27:21Z",
+      "reviewed_at": "2026-12-04T08:27:21Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_0ee44967c832a8b9ffc9",
       "language": "zh-CN",
       "source_key": "sha256:561e050b7c26722713de5707a1511134729441911cf6f6431b7e9dd47a386251",
@@ -540,6 +677,47 @@
       "created_at": "2026-10-15T08:15:34Z",
       "updated_at": "2026-10-15T08:15:34Z",
       "reviewed_at": "2026-10-15T08:15:34Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_0fa4d3b75298ad7a0b39",
+      "language": "zh-CN",
+      "source_key": "sha256:493ba0c3c07f150de9a509267682361950027481f58a62c274ea569c83682430",
+      "source": "[[[image:0]]]PA Tower slicer preview and printed.[[[/image:0]]]",
+      "target": "[[[image:0]]]PA 塔切片预览与打印件。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-c5866cb4de837ec6df5c",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "e2351bd33377b6b3fbe029f8ad258102fc165bfc7e9e06b92fc972bde84df5d3",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/pa_ga.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:45Z",
+      "updated_at": "2026-12-04T08:27:45Z",
+      "reviewed_at": "2026-12-04T08:27:45Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -811,6 +989,74 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_1483ebd8a0630f4d2a7e",
+      "language": "zh-CN",
+      "source_key": "sha256:5362f2ef6234e5b0aed2b0aa0a1c5d239bab36516a7463196b3585c23c694575",
+      "source": "[[[image:0]]]Cooling tower (fillet) model. Left: model preview in slicer; right: printed model for reference.[[[/image:0]]]",
+      "target": "[[[image:0]]]冷却塔（圆角）模型。左：切片软件中的模型预览；右：打印出的模型供参考。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-284bffe45db29a138689",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "14d21ec6283238597a50791bedd86f36eb01c97da18f3cb3c84fefc29e4e9bc1",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/cooling-abstract.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:43:16Z",
+      "updated_at": "2026-12-04T07:43:16Z",
+      "reviewed_at": "2026-12-04T07:43:16Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_14b420c98a8655a7db66",
+      "language": "zh-CN",
+      "source_key": "sha256:9e7eb264b4c36d917aa578c48ac3db9a182cf4a854f440fb51ac99cf0b529b9a",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: ensure all object flow ratios are set as intended.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：确保所有对象的流量比例均已按预期设置。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-8b344476288bd2f1311a",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:47:41Z",
+      "updated_at": "2026-12-04T07:47:41Z",
+      "reviewed_at": "2026-12-04T07:47:41Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_14e9f9bb7ab7ec8585bd",
       "language": "zh-CN",
       "source_key": "sha256:74448844726337be2bc8a532dc72afdbfac5897f2936b6134e16a8f7be1802b7",
@@ -959,6 +1205,24 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_1890277cc06fb0bde0d6",
+      "language": "zh-CN",
+      "source_key": "sha256:886c51e42d7dccf94d168a57bb4848853c8a8adf294c38bd11e2b36b883c8f14",
+      "source": "Starting Point & Evaluation Guide",
+      "target": "起点与评估指南",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-ab01b3bae6d19064f61d",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T08:27:37Z",
+      "updated_at": "2026-12-04T08:27:37Z",
+      "reviewed_at": "2026-12-04T08:27:37Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_1978ebed9fdf4731b040",
@@ -1799,6 +2063,41 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_28c7802efb1def7fba52",
+      "language": "zh-CN",
+      "source_key": "sha256:0c233a34d36932d358ff9a4172c54a37a4802cdad6b69b20ee207a88ec06023f",
+      "source": "[[[fmt:0]]]Flow ratio setting[[[/fmt:0]]]: set the [[[fmt:1]]]global[[[/fmt:1]]] filament flow ratio to 1.",
+      "target": "[[[fmt:0]]]流量比例设置[[[/fmt:0]]]：将[[[fmt:1]]]全局[[[/fmt:1]]]线材流量比例设置为 1。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-984dfd81f06fa9db567f",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:47:37Z",
+      "updated_at": "2026-12-04T07:47:37Z",
+      "reviewed_at": "2026-12-04T07:47:37Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_29394620ec9d6a5e5cb6",
       "language": "zh-CN",
       "source_key": "sha256:039fc3a3642191319305cdff9e606c70d316087b5d4837511a3904adf9b68429",
@@ -2076,6 +2375,57 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_2ed19810051f63f1adf1",
+      "language": "zh-CN",
+      "source_key": "sha256:c2ef1bf1553ce54357f94cc8598c81e54dd3ffd8a7b79f78f3a2630c9ff436a0",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: slice the plate, confirm that the [[[fmt:1]]]fan[[[/fmt:1]]], [[[fmt:2]]]layer time[[[/fmt:2]]], and [[[fmt:3]]]temperature[[[/fmt:3]]] settings match the intended values. Fan speed should change every 25 layers. From bottom to top, the speed is 30, 20, 10, 0, 100, 80, 60, 50, 40, 30, 20 (11 steps in total).",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：切片该盘，确认[[[fmt:1]]]风扇[[[/fmt:1]]]、[[[fmt:2]]]层时间[[[/fmt:2]]]和[[[fmt:3]]]温度[[[/fmt:3]]]设置符合预期。风扇速度应每 25 层变化一次。从底部到顶部，速度依次为 30、20、10、0、100、80、60、50、40、30、20（共 11 个台阶）。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-75d38df515c9cd11b964",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:51Z",
+      "updated_at": "2026-12-04T08:25:51Z",
+      "reviewed_at": "2026-12-04T08:25:51Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_2f6a287a6fbd0577b944",
       "language": "zh-CN",
       "source_key": "sha256:932ba68dc5552a8c7db9ea0a06ebdb3073679cafe29ea282c0ed0cfc7e84d57a",
@@ -2212,6 +2562,33 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_31ccfcd78604c8ad7bff",
+      "language": "zh-CN",
+      "source_key": "sha256:9985680c3bf592013081bb8be3da9a5c8822d2418730a0f6697785bf615c70a4",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: slice the plate, confirm that the bed temperature, wall loops and speed settings match the intended values.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：切片平台，确认热床温度、壁层数和速度设置符合预期。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-5a2459d4365df5682811",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:42Z",
+      "updated_at": "2026-12-04T08:27:42Z",
+      "reviewed_at": "2026-12-04T08:27:42Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_3362c577eecd69f59d13",
       "language": "zh-CN",
       "source_key": "sha256:fd2b20c88cf6c1df4dde98f5235565e157d13bb2956b6c8d8709423a39e9654c",
@@ -2226,6 +2603,47 @@
       "created_at": "2026-10-15T08:19:37Z",
       "updated_at": "2026-10-15T08:19:37Z",
       "reviewed_at": "2026-10-15T08:19:37Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_33be14bb41668c244627",
+      "language": "zh-CN",
+      "source_key": "sha256:050a62d25bd5ea8f409e7589a79c91ade77701d9612d6454e4ac4634bdeb9ae2",
+      "source": "[[[image:0]]]Flow ratio test model for engineering materials.[[[/image:0]]]",
+      "target": "[[[image:0]]]工程材料流量比例测试模型。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-5830388dec0f8fffdabf",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "953ee98b3e814d84dae5717d0c47bc40e88095e089c1c9350806fea84d1356bc",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "50%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/flow-ratio-eng.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:42:11Z",
+      "updated_at": "2026-12-04T07:42:11Z",
+      "reviewed_at": "2026-12-04T07:42:11Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -2279,6 +2697,24 @@
       "created_at": "2026-10-15T09:02:59Z",
       "updated_at": "2026-10-15T09:02:59Z",
       "reviewed_at": "2026-10-15T09:02:59Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_347d9978d875a6cf6edb",
+      "language": "zh-CN",
+      "source_key": "sha256:88e33080e79ab16d784b0b980e270fcbce3b084ebd64799e5073bb176872dc3f",
+      "source": "Non-flexible materials",
+      "target": "非柔性材料",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-3fcba4772553aecb249a",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T08:25:41Z",
+      "updated_at": "2026-12-04T08:25:41Z",
+      "reviewed_at": "2026-12-04T08:25:41Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -2392,6 +2828,49 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_369f00a478b7b0f156ca",
+      "language": "zh-CN",
+      "source_key": "sha256:dade0b080e326ea5c776ed945a5b38c6743927d78852a046170e86b4d7a5bc87",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]max volumetric speed[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在 [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]] 中选择[[[fmt:1]]]最大体积速度[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-173a22ef3142d496abab",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:44:22Z",
+      "updated_at": "2026-12-04T07:44:22Z",
+      "reviewed_at": "2026-12-04T07:44:22Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_3761004059c36b71f306",
@@ -2560,6 +3039,47 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_39fe5894142578238944",
+      "language": "zh-CN",
+      "source_key": "sha256:f5d407b016b75abad4c8d8e9c6638bdfe6dda23f00aa3473cf45554e03c627c9",
+      "source": "[[[image:0]]]Pressure advance measurement guide. The green gauge has a numbered scale on the left and a V-slot on the right. Red lines inside the V-slot correspond to positions 1, 2, 3, and 4. Lines 1, 2, and 3 align with the scale, while line 4 does not. This shows how to read the PA value from the V-slot alignment.[[[/image:0]]]",
+      "target": "[[[image:0]]]压力提前量测量指南。绿色量规左侧有带编号的刻度，右侧有 V 形槽。V 形槽内的红线对应位置 1、2、3 和 4。线 1、2 和 3 与刻度对齐，而线 4 未对齐。这展示了如何根据 V 形槽的对齐情况读取 PA 值。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-9432085e45f338387daf",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "134aec3e363c8ab032f67bc8bad68d0f1ca77b711ad537acd2cb320f9bd14a4d",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/pressure-advance-measurement.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:35Z",
+      "updated_at": "2026-12-04T08:25:35Z",
+      "reviewed_at": "2026-12-04T08:25:35Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_3adbab4cb3c01b5a9e6f",
       "language": "zh-CN",
       "source_key": "sha256:30854a4facde1bc1dc7655d56e6bc03c555af0a7f51076d935a3e3f0b4f83d38",
@@ -2722,6 +3242,33 @@
       "created_at": "2026-10-15T09:03:15Z",
       "updated_at": "2026-10-15T09:03:15Z",
       "reviewed_at": "2026-10-15T09:03:15Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_3d7ede84deb1aa785341",
+      "language": "zh-CN",
+      "source_key": "sha256:8ebaf045836a465aeb7f68362799fd596bff0a1a124da72295e0c900f9173fd1",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: examine the printed sample surface and locate the layer where transition from smooth to rough happens. Compute the volumetric speed at the transition, and mark the speed on the printed sample.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：检查打印样品表面，找到从光滑过渡到粗糙的层。计算过渡处的体积速度，并将该速度标记在打印样品上。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-e823c216a528cdb1362f",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:47:30Z",
+      "updated_at": "2026-12-04T07:47:30Z",
+      "reviewed_at": "2026-12-04T07:47:30Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -3272,6 +3819,106 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_4ae6df9fb9db1949d203",
+      "language": "zh-CN",
+      "source_key": "sha256:b85820c0ccb844cf2e11b0d0b473a86f904e804e0160e9a8c6e9a767a617115c",
+      "source": "[[[fmt:0]]]Fan settings[[[/fmt:0]]]: fix the fan at [[[fmt:1]]]100%[[[/fmt:1]]] by setting both [[[fmt:2]]]maximum fan speed threshold[[[/fmt:2]]] and [[[fmt:3]]]minimum fan speed threshold[[[/fmt:3]]] to 100%.",
+      "target": "[[[fmt:0]]]风扇设置[[[/fmt:0]]]：将[[[fmt:2]]]最大风扇速度阈值[[[/fmt:2]]]和[[[fmt:3]]]最小风扇速度阈值[[[/fmt:3]]]均设置为 100%，使风扇固定在[[[fmt:1]]]100%[[[/fmt:1]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-ac9b3217ad92c172ece4",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:26:44Z",
+      "updated_at": "2026-12-04T08:26:44Z",
+      "reviewed_at": "2026-12-04T08:26:44Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_4bcb41b4b0caccca6152",
+      "language": "zh-CN",
+      "source_key": "sha256:96f3813c4f554594c275b205d447c627ede6f059f8c42e1d0f3b76fd496c4e75",
+      "source": "(IMPORTANT) [[[fmt:0]]]Update flow ratio parameter[[[/fmt:0]]]: set the [[[fmt:1]]]global[[[/fmt:1]]] filament flow ratio to [[[p:2]]].",
+      "target": "（重要）[[[fmt:0]]]更新流量比例参数[[[/fmt:0]]]：将[[[fmt:1]]]全局[[[/fmt:1]]]线材流量比例设置为[[[p:2]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-98267c989495dd838c79",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[p:2]]]",
+          "kind": "p",
+          "payload_hash": "3eb0a376b23d826068c9e26669b27ea5cf2003a9cb1e6f85863de76843882598",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "F_{\\text{RoughTuned}}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:58Z",
+      "updated_at": "2026-12-04T08:25:58Z",
+      "reviewed_at": "2026-12-04T08:25:58Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_4c11af37f13b90cc00d5",
       "language": "zh-CN",
       "source_key": "sha256:1577b9efc32060d101ca3fc6c2f830b9971276737b3a3192b772f807cc68fe89",
@@ -3409,6 +4056,49 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_4fae0a111602b27f1175",
+      "language": "zh-CN",
+      "source_key": "sha256:e96cf253405a5c519ec7523153475c3d992c9778534e0a2cb477e946afaf7294",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]Flow Ratio (Engineering Materials)[[[/fmt:1]]] in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在[[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]]中选择[[[fmt:1]]]流量比例（工程材料）[[[/fmt:1]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-e4365330300c00884b35",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:30Z",
+      "updated_at": "2026-12-04T08:25:30Z",
+      "reviewed_at": "2026-12-04T08:25:30Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_506210a9a1026cfddf0d",
       "language": "zh-CN",
       "source_key": "sha256:831a48ec78f3e6c0dc6343d4fb59aa04e69298c309f3d9db7f83474322fc0662",
@@ -3459,6 +4149,49 @@
       "created_at": "2026-10-15T08:42:54Z",
       "updated_at": "2026-10-15T08:42:54Z",
       "reviewed_at": "2026-10-15T08:42:54Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_511ccca614c8e018be8d",
+      "language": "zh-CN",
+      "source_key": "sha256:5b5eb6016f9791fb6deeb56453ff7a3afb353c3602d0fbe0c58f70f38dd46eff",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]Flow Ratio Fine Tune[[[/fmt:1]]] in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在 [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]] 中选择[[[fmt:1]]]流量比例微调[[[/fmt:1]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-e470cbfc60d442a348c6",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:42:46Z",
+      "updated_at": "2026-12-04T07:42:46Z",
+      "reviewed_at": "2026-12-04T07:42:46Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -3592,6 +4325,81 @@
       "reviewed_at": "2026-10-15T09:07:54Z",
       "reviewer": "batch-approve",
       "review_comment": "Corrected protected placeholder order before approval"
+    },
+    {
+      "record_id": "tm_532c361b7b3c6d09d690",
+      "language": "zh-CN",
+      "source_key": "sha256:4f2564b9e78b4c344fe82ff65742668a6202bac780752f8719b1659217dd9485",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: ensure that the [[[fmt:1]]]object flow ratio[[[/fmt:1]]] of each patch is set as intended, and that [[[fmt:2]]]temperature[[[/fmt:2]]], [[[fmt:3]]]max volumetric speed[[[/fmt:3]]] and [[[fmt:4]]]cooling parameters[[[/fmt:4]]] match the intended values.\n[[[fmt:5]]]NOTE[[[/fmt:5]]]: in most slicers, object flow ratio would show up only if [[[fmt:6]]]Developer Mode[[[/fmt:6]]] is on.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：确保每个色块的[[[fmt:1]]]物体流量比例[[[/fmt:1]]]设置符合预期，且[[[fmt:2]]]温度[[[/fmt:2]]]、[[[fmt:3]]]最大体积速度[[[/fmt:3]]]和[[[fmt:4]]]冷却参数[[[/fmt:4]]]符合预期。\n[[[fmt:5]]]注意[[[/fmt:5]]]：在大多数切片软件中，仅当[[[fmt:6]]]开发者模式[[[/fmt:6]]]开启时才会显示物体流量比例。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-918de00f7ad0f8b95fc0",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:4]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:5]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:6]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:39Z",
+      "updated_at": "2026-12-04T08:27:39Z",
+      "reviewed_at": "2026-12-04T08:27:39Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_53c25244ddf0606cc910",
@@ -3965,6 +4773,80 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_602273ba4e9e79221831",
+      "language": "zh-CN",
+      "source_key": "sha256:cd50bf40b52b4c2bcf18cd9c87782e239d006df249a5b7488e93889d48cd5ed4",
+      "source": "[[[image:0]]]Process record example of max volumetric speed test.[[[/image:0]]]",
+      "target": "[[[image:0]]]最大体积速度测试的过程记录示例。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-9a1187b78c1037571e8a",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "2511f34b801c7e49d0c7bba3b6f435a063df0bd60f61c55851dc48a5c06edd62",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/mvs-record.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:26:55Z",
+      "updated_at": "2026-12-04T08:26:55Z",
+      "reviewed_at": "2026-12-04T08:26:55Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_60eb0eb461ca0fe587ec",
+      "language": "zh-CN",
+      "source_key": "sha256:6d07ee08366d94d47b0df238c8b19155590f178be491b4ab79a1a18e01aa8c37",
+      "source": "[[[p:0]]] = the minimum fan speed that prints without obvious curling for the top 7 steps",
+      "target": "[[[p:0]]] = 顶部 7 个梯级打印时无明显翘曲的最小风扇速度",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-4819cb6cb9357c3b2ce2",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "80923fd4169a833230369dbf2bd67680c83215f8f96d9ce98f7f2e35de85cdf8",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "Fan_{\\text{min}}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:56Z",
+      "updated_at": "2026-12-04T08:27:56Z",
+      "reviewed_at": "2026-12-04T08:27:56Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_6105f03390be81161a94",
       "language": "zh-CN",
       "source_key": "sha256:fdc0887ea045ef5d25546bc6e886b3283b9c66bbd008fedc61eeb2a8332dfc31",
@@ -3979,6 +4861,47 @@
       "created_at": "2026-10-15T08:16:04Z",
       "updated_at": "2026-10-15T08:16:04Z",
       "reviewed_at": "2026-10-15T08:16:04Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_6178964c1cf6b5d57733",
+      "language": "zh-CN",
+      "source_key": "sha256:aa00df01be58b0c7fcd9574040fc85310c843ac87fef012dd5bced19c1bc017a",
+      "source": "[[[image:0]]]Flow ratio process record example picture.[[[/image:0]]]",
+      "target": "[[[image:0]]]流量比例过程记录示例图。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-ff7f4a5f6ac453cc750c",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "80ec53434ad4415685b2990628fd1e7b2de31af9a6df8b847703f28faefeb2ff",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "50%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/flow-ratio-example.jpg",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:42:34Z",
+      "updated_at": "2026-12-04T07:42:34Z",
+      "reviewed_at": "2026-12-04T07:42:34Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -4350,6 +5273,76 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_67f83e3c9f74fcd53c3a",
+      "language": "zh-CN",
+      "source_key": "sha256:7959c708ebfcd61bf91cb7ddfdec994e0d3a2258f73967b08896218bec5cf0ba",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]Flow Ratio Rough Tune[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]]",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在[[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]]中选择[[[fmt:1]]]流量比例粗调[[[/fmt:1]]]模型",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-ad36efaf01dbcfa486d6",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:30Z",
+      "updated_at": "2026-12-04T08:27:30Z",
+      "reviewed_at": "2026-12-04T08:27:30Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_685bb00a283353723c71",
+      "language": "zh-CN",
+      "source_key": "sha256:9a8d12eb534d3fee4606750d0a467dc05535bb8c27f3a1880cc0cdcc157968cd",
+      "source": "[[[fmt:0]]]Fine Tune Stage[[[/fmt:0]]]",
+      "target": "[[[fmt:0]]]微调阶段[[[/fmt:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-3404cc473cbf0d4b18f7",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:17Z",
+      "updated_at": "2026-12-04T08:25:17Z",
+      "reviewed_at": "2026-12-04T08:25:17Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_68bee97f9cab524c197e",
       "language": "zh-CN",
       "source_key": "sha256:21b9851d046de319268640ada45ca5c111a57fcb0437978e55acc6457f370285",
@@ -4556,6 +5549,39 @@
       "created_at": "2026-10-19T01:11:15Z",
       "updated_at": "2026-10-19T01:11:15Z",
       "reviewed_at": "2026-10-19T01:11:15Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_6c3de82d700b4c81468f",
+      "language": "zh-CN",
+      "source_key": "sha256:04c183a23f5fc17433cdef875b4f25e3b62ae2ef936339bfbe39f7051beaa75d",
+      "source": "[[[p:0]]] = the minimum fan speed that prints without obvious curling for the bottom 4 steps",
+      "target": "[[[p:0]]] = 底部 4 个台阶打印时无明显翘边的最小风扇速度",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-8496d46aa97d04d0115e",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "80923fd4169a833230369dbf2bd67680c83215f8f96d9ce98f7f2e35de85cdf8",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "Fan_{\\text{min}}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:15Z",
+      "updated_at": "2026-12-04T08:25:15Z",
+      "reviewed_at": "2026-12-04T08:25:15Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -4850,6 +5876,49 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_758a0838c8526b15c6bf",
+      "language": "zh-CN",
+      "source_key": "sha256:a3e7c623e8067e7fa6f6759ec7fb4036a724b9fd7645b0b024251e868a4ac362",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: slice the plate, confirm that [[[fmt:1]]]temperature[[[/fmt:1]]], [[[fmt:2]]]print speed[[[/fmt:2]]] match the intended values.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：切片该盘，确认[[[fmt:1]]]温度[[[/fmt:1]]]、[[[fmt:2]]]打印速度[[[/fmt:2]]]符合预期。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-4f64de31aa643a4555e0",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:45Z",
+      "updated_at": "2026-12-04T08:25:45Z",
+      "reviewed_at": "2026-12-04T08:25:45Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_75c669f5c87cfdb7b25e",
@@ -5330,6 +6399,51 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_7f66e468f6754312385b",
+      "language": "zh-CN",
+      "source_key": "sha256:9a373cbce884dc8b521343a4cdd547bb9bb8418edba5270ef241ad6cf994d4d5",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: slice the plate, confirm that",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：切片该盘，确认",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-43025cec60d0f8e0eb40",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:25:38Z",
+      "updated_at": "2026-12-04T08:25:38Z",
+      "reviewed_at": "2026-12-04T08:25:38Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_812b861fe53632ec8c3a",
+      "language": "zh-CN",
+      "source_key": "sha256:8bc1796fadffaff3198a575a65538cde315d20a8aa95151ae53ea657c2f13eca",
+      "source": "Flow ratio test model for engineering materials.",
+      "target": "工程材料流量比例测试模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-058c236042c54dd87291",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T07:46:22Z",
+      "updated_at": "2026-12-04T07:46:22Z",
+      "reviewed_at": "2026-12-04T07:46:22Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_815a4a518b7f85379aa5",
       "language": "zh-CN",
       "source_key": "sha256:4c6fa89e8c715ed1e5a0e8ac4dd78b78886c7b3f63e7fd0518658aae0bad27bd",
@@ -5628,6 +6742,24 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_871c8e7b2ad377e7efb9",
+      "language": "zh-CN",
+      "source_key": "sha256:4305f1547a0f9df8e27119a34ce778117ad366938c9e838f63961740c1015dd6",
+      "source": "Engineering Material Procedure",
+      "target": "工程材料步骤",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-8a664d186882a65c8f68",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T08:27:03Z",
+      "updated_at": "2026-12-04T08:27:03Z",
+      "reviewed_at": "2026-12-04T08:27:03Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_872b0c8d2a0493579490",
       "language": "zh-CN",
       "source_key": "sha256:676d9070960e59a3751dd82825dd8bb35c35d2dbcdcd76d9034f1952d7c52d50",
@@ -5890,6 +7022,67 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_8d3cbff4b043b0d02b13",
+      "language": "zh-CN",
+      "source_key": "sha256:a662f5432e1c05a3735a09ea7cfda99d43a8a53cc62aa648918474e00ace45db",
+      "source": "PLA (polylactic acid) is a semi-crystalline, low-glass-transition material ([[[p:0]]]). Unlike engineering plastics such as ABS or ASA, PLA needs rapid cooling after extrusion to solidify. Because PLA's [[[p:1]]] is usually between 50 °C and 60 °C, insufficient cooling can soften the filament inside the heatbreak and cause a clog. At the same time, PLA keeps excellent interlayer bonding even with heavy cooling, so most manufacturers (including Bambu Lab) set the minimum fan speed to 100% or close to it by default. Therefore, cooling calibration for PLA only needs to find the maximum fan-speed threshold ([[[p:2]]]).",
+      "target": "PLA（聚乳酸）是一种半结晶、低玻璃化转变温度的材料（[[[p:0]]]）。与 ABS 或 ASA 等工程塑料不同，PLA 挤出后需要快速冷却才能固化。由于 PLA 的[[[p:1]]]通常在 50 °C 至 60 °C 之间，冷却不足会导致线材在热断处软化并造成堵塞。同时，即使冷却强度很大，PLA 仍能保持优异的层间结合力，因此大多数厂商（包括 Bambu Lab）默认将最小风扇速度设为 100% 或接近 100%。因此，PLA 的冷却校准只需找出最大风扇速度阈值（[[[p:2]]]）。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-7162eb1a28832da5d1eb",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "0ff38229e509247e830f0357e0c4ceeaff3caa1cbf1960058d397bc9bbc2e555",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "T_g \\approx 60^\\circ C"
+            ]
+          }
+        },
+        {
+          "token": "[[[p:1]]]",
+          "kind": "p",
+          "payload_hash": "b62040dd76abe5e4723bf3244ec09e33a463e95bf26b990c4504096d606ee8a0",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "T_g"
+            ]
+          }
+        },
+        {
+          "token": "[[[p:2]]]",
+          "kind": "p",
+          "payload_hash": "217df9e9228076925ffed6dc48e779ebfa572350663255c51e7a1af59ee44edb",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "Layer_{\\text{max}}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:34Z",
+      "updated_at": "2026-12-04T08:27:34Z",
+      "reviewed_at": "2026-12-04T08:27:34Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_8dff8472940c6079a021",
       "language": "zh-CN",
       "source_key": "sha256:dccdf4bc74b7cc4f9d801186e5d30e1ff940a63367f25c3222059918b6e79bcb",
@@ -5942,6 +7135,24 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_9276eb2ea84aae62b6d1",
+      "language": "zh-CN",
+      "source_key": "sha256:c9b7bb6492a1dcc1bb82d48ddce1eb63d0c7f79c9e231684b3806a29edb0cfbe",
+      "source": "Flexible materials",
+      "target": "柔性材料",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-74125087651d1b889d69",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T08:27:53Z",
+      "updated_at": "2026-12-04T08:27:53Z",
+      "reviewed_at": "2026-12-04T08:27:53Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_935d62ace3fff5683b88",
@@ -6402,6 +7613,33 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_99b129bc276da355bcd4",
+      "language": "zh-CN",
+      "source_key": "sha256:ed9a837137f752d8b6fd18df73e7fe16bfda26e9df24770aae6359750dcd8fb9",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: check the top surface for raised arcs:",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：检查顶面是否有凸起的弧线：",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-56e548293e60c61b5db2",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:42:54Z",
+      "updated_at": "2026-12-04T07:42:54Z",
+      "reviewed_at": "2026-12-04T07:42:54Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_99b802f5be8c5b8ea791",
       "language": "zh-CN",
       "source_key": "sha256:8733c18181d039231fe34ad22925117a8420917f9b2945bddc249031cc85ff0c",
@@ -6800,6 +8038,42 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_a3e1a867eaa93d75eb5c",
+      "language": "zh-CN",
+      "source_key": "sha256:e0e76f0c33c2aee5fdf400ed7fc2a64814baa42892653c7704d5d83d2f9d921a",
+      "source": "All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [[[link:0]]]a more detailed slicer operation guide[[[/link:0]]],",
+      "target": "所有校准都从基线开始。通常，切片软件内置的通用预设是良好的基线（例如 Generic PLA、Generic ABS）。您将使用切片软件访问基线预设、修改参数并导出独立预设。在耗材参数开发方法知识库中可以找到[[[link:0]]]更详细的切片软件操作指南[[[/link:0]]]，",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-bdeb55f264bca237ec6e",
+      "source_placeholders": [
+        {
+          "token": "[[[link:0]]]",
+          "kind": "link",
+          "payload_hash": "51a0e1c33c1a1ed2f5ba5a7d4fdfea568c0bdd5d80cd34de012a348a21ec79fd",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/Oyy1wNEYJiN0UIkHT6ic8OB5nVd",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:45:18Z",
+      "updated_at": "2026-12-04T07:45:18Z",
+      "reviewed_at": "2026-12-04T07:45:18Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_a3fdcbb89f2c6bf1ede4",
       "language": "zh-CN",
       "source_key": "sha256:3d274bc08309bbe240f9a91dd5bba35d3aeafc0388bfb4c54ae4e0b49c4c5a93",
@@ -7015,6 +8289,41 @@
       "created_at": "2026-10-19T01:10:25Z",
       "updated_at": "2026-10-19T01:10:25Z",
       "reviewed_at": "2026-10-19T01:10:25Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_a9a8682039000ad7a523",
+      "language": "zh-CN",
+      "source_key": "sha256:45bbfd75287198ad512b3b4b986fcc0ca94c512376600d1ad714de0486bc6711",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select the key model in [[[fmt:1]]]all-in-one.3mf[[[/fmt:1]]];",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在 [[[fmt:1]]]all-in-one.3mf[[[/fmt:1]]] 中选择钥匙模型；",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-a408aa03ff2beec29457",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:41:32Z",
+      "updated_at": "2026-12-04T07:41:32Z",
+      "reviewed_at": "2026-12-04T07:41:32Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -7444,6 +8753,24 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_b53d3cc65ff9697ca6a2",
+      "language": "zh-CN",
+      "source_key": "sha256:00a816abe907fc826759c783d1101a2659f883192a45a4b892156692f3ff562e",
+      "source": "Non-Engineering Material Procedure",
+      "target": "非工程材料步骤",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-d61ee6b5623be98a1d39",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T07:45:54Z",
+      "updated_at": "2026-12-04T07:45:54Z",
+      "reviewed_at": "2026-12-04T07:45:54Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_b6b7e420cb52cbdf7d77",
       "language": "zh-CN",
       "source_key": "sha256:2295818dc51364e1300be3d1ac0f48039faad26ff6b4fb03589a4a78a350c6b5",
@@ -7513,6 +8840,49 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_b952ca7328fa1dbe8690",
+      "language": "zh-CN",
+      "source_key": "sha256:d81e94059eb32d1c18b61c64c7837c72e084858041305f8bddb39f2be2ee76ab",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select the [[[fmt:1]]]15-6 cooling tower[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在 [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]] 中选择 [[[fmt:1]]]15-6 冷却塔[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-43113411f9c747811f77",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:41:57Z",
+      "updated_at": "2026-12-04T07:41:57Z",
+      "reviewed_at": "2026-12-04T07:41:57Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_b958099454c1f16eaf91",
@@ -7736,6 +9106,39 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_be93f6648c808b77a6fb",
+      "language": "zh-CN",
+      "source_key": "sha256:3a1a278d3eb09641e589ff7e5b8e14b63be36a3cf38315247b5fc211fd51f395",
+      "source": "[[[p:0]]] (standard value)",
+      "target": "[[[p:0]]]（标准值）",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-18ac2a939477bbde229b",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "0de7a4301a767139f80c24d9214ffa9420c4f9691a67423517da0b64f3b5c11f",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "Layer_{\\text{max}} = 6 \\,\\text{s}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:48Z",
+      "updated_at": "2026-12-04T08:27:48Z",
+      "reviewed_at": "2026-12-04T08:27:48Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_bea938df5f66eae084c4",
       "language": "zh-CN",
       "source_key": "sha256:3ed7620893a2ec7d9c428f4e9560b07322db17367f53ef2c2ce674a00a063386",
@@ -7840,6 +9243,74 @@
       "created_at": "2026-10-15T06:45:30Z",
       "updated_at": "2026-10-15T06:45:30Z",
       "reviewed_at": "2026-10-15T06:45:30Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_c1a1ea8b8f998b21dafd",
+      "language": "zh-CN",
+      "source_key": "sha256:d5a03cc5abdecd995de00b5ecc254015e5435f7e5aea0fec1fbe21f257a7f0b0",
+      "source": "[[[fmt:0]]]Rough Tune Stage[[[/fmt:0]]]",
+      "target": "[[[fmt:0]]]粗调阶段[[[/fmt:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-0f3a5f267125b417f8da",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:05Z",
+      "updated_at": "2026-12-04T08:27:05Z",
+      "reviewed_at": "2026-12-04T08:27:05Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_c36ede3684fa9f4d6360",
+      "language": "zh-CN",
+      "source_key": "sha256:332920f54c14018be0dd7cf11aca4c9e1b66498da61995914e8d8256edbc8c76",
+      "source": "[[[image:0]]]Retraction test model slicer preview.[[[/image:0]]]",
+      "target": "[[[image:0]]]回抽测试模型的切片软件预览。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-06d34024178da480702f",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "0ca87ee5568f7e1deef06bccdc98c8d3d83dd34e94bdc3a7166b1e63b9e1f102",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/retraction_ga.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:07Z",
+      "updated_at": "2026-12-04T08:27:07Z",
+      "reviewed_at": "2026-12-04T08:27:07Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -7996,6 +9467,47 @@
       "created_at": "2026-10-15T09:00:16Z",
       "updated_at": "2026-10-15T09:00:16Z",
       "reviewed_at": "2026-10-15T09:00:16Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_c7c71025c51bdb5258b2",
+      "language": "zh-CN",
+      "source_key": "sha256:71b9f52ecf1b6b2ed5a0e2c324c2d86d5c50e412b46da6f85164fc028a46c939",
+      "source": "[[[image:0]]]Max volumetric speed test model slicer previews.[[[/image:0]]]",
+      "target": "[[[image:0]]]最大体积速度测试模型切片预览。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-da81de12e461d5b6063e",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "2a3975bcbf2e48673b9bd70521f10c7a06b870ca191afad37b8828a28dce63ce",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/mvs-ga.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:46:19Z",
+      "updated_at": "2026-12-04T07:46:19Z",
+      "reviewed_at": "2026-12-04T07:46:19Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -8162,6 +9674,47 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_cc791390b6f0b92218b1",
+      "language": "zh-CN",
+      "source_key": "sha256:d4097729752587077f729960e49730e2ca1b0e3a3c2262b75f18a3d9dc594129",
+      "source": "[[[image:0]]]Cooling variable definitions.[[[/image:0]]]",
+      "target": "[[[image:0]]]冷却变量定义。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-56db1552d67c4e40ce1e",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "a2900eaa4282cc84149342c1fc839a5d0ea75c9c59553a17b6a4e3d7935a1013",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets\\cooling_params_def.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:41:43Z",
+      "updated_at": "2026-12-04T07:41:43Z",
+      "reviewed_at": "2026-12-04T07:41:43Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_cd602c2341450af073ff",
       "language": "zh-CN",
       "source_key": "sha256:ec84cdc232cab625c67b4147094ef4d4ccc3b03377202632eda1660a4706b428",
@@ -8178,6 +9731,33 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_cdfc7eab610407582436",
+      "language": "zh-CN",
+      "source_key": "sha256:7118c21285917e33c3313ef2c0d9cbd28a2d69aea3832b364c35a4a3de680869",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: check whether the top surface shows raised arcs:",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：检查顶面是否出现凸起弧线：",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-f4d7b19b35e8bbcf538b",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:59Z",
+      "updated_at": "2026-12-04T08:27:59Z",
+      "reviewed_at": "2026-12-04T08:27:59Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_cf9120bbbb76bfd66867",
@@ -8239,6 +9819,49 @@
       "created_at": "2026-10-15T09:02:58Z",
       "updated_at": "2026-10-15T09:02:58Z",
       "reviewed_at": "2026-10-15T09:02:58Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_d05f659af180386b0f7a",
+      "language": "zh-CN",
+      "source_key": "sha256:0350b347973f12a3dd1d905fa951103800b155cb4760dff3eecada6028265d11",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: hold the printed sample up to a stable light source and examine the [[[fmt:1]]]internal crossing area[[[/fmt:1]]] for light leaks. If light leaks through, mark that speed as NG.If no light leaks, mark it as G. The maximum speed that is G is taken as the max print speed. Convert the print speed to volumetric speed according to the [[[fmt:2]]]Volumetric Flow Calculation and Notes[[[/fmt:2]]] section, and record the max volumetric speed.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：将打印样品置于稳定光源下，检查[[[fmt:1]]]内部交叉区域[[[/fmt:1]]]是否漏光。如果出现漏光，将该速度标记为 NG。如果不漏光，则标记为 G。将标记为 G 的最大速度作为最大打印速度。根据[[[fmt:2]]]体积流量计算与说明[[[/fmt:2]]]章节将打印速度换算为体积速度，并记录最大体积速度。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-e557755e27d92c1bd399",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "fbb370c48302ac8e430042567efec32ff084e06fba476761206550ae580b852b",
+          "payload": {
+            "t": "Emph"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:27Z",
+      "updated_at": "2026-12-04T08:27:27Z",
+      "reviewed_at": "2026-12-04T08:27:27Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -8529,6 +10152,33 @@
       "created_at": "2026-10-15T06:43:44Z",
       "updated_at": "2026-10-15T06:43:44Z",
       "reviewed_at": "2026-10-15T06:43:44Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_d7b08a6f08214a5056e3",
+      "language": "zh-CN",
+      "source_key": "sha256:027159eeb2db9d96d9e5454d60dce01e443f4b2a22aa3909187c3189fc113c3b",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: Find the largest flow ratio patch with no raised lines in the central region, and write the number on the patch into the filament profile.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：找出中心区域没有凸起线条的最大流量比例色块，并将色块上的数字写入线材配置。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-078f1d82212d310b5761",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:51Z",
+      "updated_at": "2026-12-04T08:27:51Z",
+      "reviewed_at": "2026-12-04T08:27:51Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -8945,6 +10595,88 @@
       "review_comment": "Batch approval of validated candidates"
     },
     {
+      "record_id": "tm_deaa3dac142cfce2f599",
+      "language": "zh-CN",
+      "source_key": "sha256:b7076d24e6b7a0c140838092f0ce25e6c7605b187039cbf993df7d9574a09c0a",
+      "source": "[[[image:0]]]Key-shaped model for bed temperature test. Top: model preview in slicer; bottom: curling at different bed temperatures.[[[/image:0]]]",
+      "target": "[[[image:0]]]用于热床温度测试的钥匙形模型。上：切片软件中的模型预览；下：不同热床温度下的翘边情况。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-108cf68ef3b4f84f0179",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "895d4b4e60da5202620e19541a51a211f8a5327001cb9c69dd201e2004dc61fb",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/bed-temperature-abstract.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:00Z",
+      "updated_at": "2026-12-04T08:27:00Z",
+      "reviewed_at": "2026-12-04T08:27:00Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_deb4248db485b723b466",
+      "language": "zh-CN",
+      "source_key": "sha256:8277d3dd3388eaffeb3b8b087ef1a575e661824ba271b8db55d732b030eb010d",
+      "source": "[[[image:0]]]Extrusion test result showing two patches. The left patch is labeled \"Optimal\" and has a smooth surface with no obvious defects. The right patch is labeled \"Too large\" and shows a larger extrusion shape with visible depressions.[[[/image:0]]]",
+      "target": "[[[image:0]]]挤出测试结果显示两个色块。左侧色块标注为\"最佳\"，表面光滑，无明显缺陷。右侧色块标注为\"过大\"，显示出更大的挤出形状，并有可见的凹陷。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-260c5b9a7badad834246",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "f08074909ed0e083fcd9e691490f03c47c4a151959c14c70e06540e3de296348",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/flow-ratio-test-samples.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:43:07Z",
+      "updated_at": "2026-12-04T07:43:07Z",
+      "reviewed_at": "2026-12-04T07:43:07Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_df27a834f7738e6f8ee2",
       "language": "zh-CN",
       "source_key": "sha256:f749aed7286d9b2a8fe7a551d626f2f4f387b994ab756767decb2d8cc2f68771",
@@ -9213,6 +10945,33 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_e5d7697553180f62c7f5",
+      "language": "zh-CN",
+      "source_key": "sha256:c40a60ad9711f662c4571d9ff9484efa1aa4e66a0ddf01702efd62ec182eb9fd",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: the layer time is 15 seconds for the bottom 4 steps, and 6 seconds for the rest steps (the reason the model is named 15-6 cooling tower). Record:",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：底部 4 个梯级的层时间为 15 秒，其余梯级的层时间为 6 秒（这就是该模型命名为 15-6 冷却塔的原因）。记录：",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-286c6ee36a4b961d8f11",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:15Z",
+      "updated_at": "2026-12-04T08:27:15Z",
+      "reviewed_at": "2026-12-04T08:27:15Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_e7511226c32714bd6ebb",
       "language": "zh-CN",
       "source_key": "sha256:22624078f566aea7172398abde96f4648f433c4ee520fcdf1d9c5613adbf7fef",
@@ -9331,6 +11090,116 @@
       "created_at": "2026-10-15T08:11:25Z",
       "updated_at": "2026-10-15T08:11:25Z",
       "reviewed_at": "2026-10-15T08:11:25Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_e9a392c59783fe05eb82",
+      "language": "zh-CN",
+      "source_key": "sha256:81ada77524aba4946b1602bda603437033b87823c13fe68e87565f940a794f4d",
+      "source": "[[[p:0]]] (standard value)",
+      "target": "[[[p:0]]]（标准值）",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-7f9d922145a93cff1a65",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "0864c9b77f25436635d6186bf27c41682d315033e4a6742ea057a9f924bb1780",
+          "payload": {
+            "t": "Math",
+            "c": [
+              {
+                "t": "InlineMath"
+              },
+              "Layer_{\\text{min}} = 15 \\,\\text{s}"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:44:27Z",
+      "updated_at": "2026-12-04T07:44:27Z",
+      "reviewed_at": "2026-12-04T07:44:27Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_ea6f4bdfa8f874b56b35",
+      "language": "zh-CN",
+      "source_key": "sha256:449d2bb28011250963f25a5e03933d11e5944616611e25eecf1ea340631fe7d3",
+      "source": "In this test, you will be evaluating a number of printed models. See the Filament Preset Wiki for [[[link:0]]]a more detailed evaluation guide[[[/link:0]]].",
+      "target": "在本测试中，您将评估多个打印模型。在耗材参数开发方法知识库中可以找到[[[link:0]]]更详细的评估指南[[[/link:0]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-e1dba9979362a8896177",
+      "source_placeholders": [
+        {
+          "token": "[[[link:0]]]",
+          "kind": "link",
+          "payload_hash": "106540bf5a734eede83d33b5dbc071f82f8a82e61b0cb468de725b8f5b5790da",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:44:13Z",
+      "updated_at": "2026-12-04T07:44:13Z",
+      "reviewed_at": "2026-12-04T07:44:13Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_eac5e14759145ce988b2",
+      "language": "zh-CN",
+      "source_key": "sha256:c3927559c3d7ab7f6ef9324580d349f637241e503af0b1d5b047275b47375db8",
+      "source": "[[[image:0]]]An example of a good cooling process record picture.[[[/image:0]]]",
+      "target": "[[[image:0]]]良好的冷却过程记录图片示例。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-d1fefad22af29af3f3ac",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "2a723765d56e6f92af70cc68ae6818f007216098337b5b412ff73a761e6212a6",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/cooling-record.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:26:58Z",
+      "updated_at": "2026-12-04T08:26:58Z",
+      "reviewed_at": "2026-12-04T08:26:58Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -9625,6 +11494,24 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_f124eec69fab9ec66888",
+      "language": "zh-CN",
+      "source_key": "sha256:57f903c114edbebba8d2850878c2df9485cdd2521d015c568fb2e20f57d8ba06",
+      "source": "A base preset is the starting filament profile for a specific printer and material combination. It is meant to be a safe, reliable configuration that produces a successful print without advanced tuning, and it serves as the parent for all further optimization, such as max flow rate tests and retraction calibration.",
+      "target": "基础预设是针对特定打印机和材料组合的起始线材配置。它旨在成为一种安全、可靠的配置，无需高级调校即可成功打印，并作为所有后续优化（如最大流量测试和回抽校准）的父级预设。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-116d89ba49d041cde502",
+      "source_placeholders": [],
+      "created_at": "2026-12-04T07:42:27Z",
+      "updated_at": "2026-12-04T07:42:27Z",
+      "reviewed_at": "2026-12-04T07:42:27Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_f2c9f84eb09913a7c95a",
       "language": "zh-CN",
       "source_key": "sha256:9db978923589ec33eb6a2669312c509f07061825d0f7ef807a3bce30468e6fa8",
@@ -9710,6 +11597,57 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_f44ba0fa7932360fe5a7",
+      "language": "zh-CN",
+      "source_key": "sha256:04d0f4e2849571f91bf89cd883d026acf0f2476920585e6ec7e15d1f9504ae18",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: slice the plate, confirm that the [[[fmt:1]]]fan[[[/fmt:1]]], [[[fmt:2]]]layer time[[[/fmt:2]]], and [[[fmt:3]]]temperature[[[/fmt:3]]] settings match the intended values.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：切片平台，确认[[[fmt:1]]]风扇[[[/fmt:1]]]、[[[fmt:2]]]层时间[[[/fmt:2]]]和[[[fmt:3]]]温度[[[/fmt:3]]]设置符合预期。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-bea99172cb0d155574bd",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T08:27:10Z",
+      "updated_at": "2026-12-04T08:27:10Z",
+      "reviewed_at": "2026-12-04T08:27:10Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_f47654a25f2ba38df2ab",
@@ -9887,6 +11825,49 @@
       "created_at": "2026-10-15T08:47:15Z",
       "updated_at": "2026-10-15T08:47:15Z",
       "reviewed_at": "2026-10-15T08:47:15Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_f647f0a3917e43a74367",
+      "language": "zh-CN",
+      "source_key": "sha256:35c374d6514aa051c04bb73a37160f40640a235683cd536a890f8d692b063a41",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select the [[[fmt:1]]]100 cooling tower[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在 [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]] 中选择 [[[fmt:1]]]100 冷却塔[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-94370aa58ad5b692fa35",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-04T07:44:43Z",
+      "updated_at": "2026-12-04T07:44:43Z",
+      "reviewed_at": "2026-12-04T07:44:43Z",
       "reviewer": "local-ui",
       "review_comment": null
     },

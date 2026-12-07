@@ -12,19 +12,18 @@ def _under(path: tuple[Any, ...], roots: set[tuple[Any, ...]]) -> bool:
 
 
 def _allowed_view(value: Any) -> Any:
-    """Normalize translatable text runs while retaining formatting/protected nodes."""
+    """Drop translatable text runs while retaining formatting/protected nodes."""
     if isinstance(value, list):
         result: list[Any] = []
         for item in value:
             viewed = _allowed_view(item)
-            if viewed == ("text",) and result and result[-1] == ("text",):
-                continue
-            result.append(viewed)
+            if viewed is not None:
+                result.append(viewed)
         return result
     if isinstance(value, dict):
         node_type = value.get("t")
         if node_type in {"Str", "Space", "SoftBreak", "LineBreak"}:
-            return ("text",)
+            return None
         if node_type in {"Math", "Code", "RawInline", "RawBlock", "CodeBlock"}:
             return value
         if node_type == "Link":

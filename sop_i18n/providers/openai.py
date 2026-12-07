@@ -165,7 +165,7 @@ class OpenAIProvider:
                 if isinstance(item, dict) and "job_id" in item and "target" in item:
                     normalized.append({"job_id": item["job_id"], "target": item["target"]})
                 elif isinstance(item, dict) and "job_id" in item:
-                    alias = next((name for name in ("translation", "translated_text", "text", "content") if name in item), None)
+                    alias = next((name for name in ("target_text", "translation", "translated_text", "text", "content") if name in item), None)
                     normalized.append({"job_id": item["job_id"], "target": item[alias]} if alias else item)
                 else:
                     normalized.append(item)
