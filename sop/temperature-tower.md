@@ -5,7 +5,7 @@
 - All materials
 - Most FDM 3D printers
 
-![Temperature tower slicer preview and printed.](assets/temperature-tower-ga.png)
+![Temperature tower slicer preview and printed.](assets/temperature-tower-ga.png){width=80%}
 
 ---
 
@@ -25,25 +25,30 @@ A model containing stringing, bridge and overhang is printed repeatedly at diffe
 ## Preparation
 
 1. Dry the filament thoroughly.
-2. Download **temperature-tower** model from **model library**, use "flexible" version for flexible materials (e.g. TPU), and use "rigid" version otherwise.
+2. Slicer settings: set **fan thresholds** according to the results of the cooling calibration, and set **nozzle temperature** in the filament profile to the highest printable temperature for the material. 
 
 ---
 
 ## Procedure
 
-1. **Slicer settings**: 
-   - Set fan thresholds according to the results of the cooling calibration, enable **keep fan always on**, disable **slow down print for better cooling**, and disable **force cooling for overhangs/bridges**.
-   - Set the **nozzle temperature** in the filament profile to the highest printable temperature for the material. 
-   - Set all relevant speeds at 50 mm/s.
+### Rigid material procedure
+
+1. **Model selection**: select **Temperature Tower (Rigid)** model in **all-in-one.3mf**.
+2. **Slicer settings**: after slicing, insert an `M104 Sxx` command every 50 layers to lower the temperature by 10 °C. (For example, if the highest PLA print temperature is 250 °C, add `M104 S240` at layer Z=50, `M104 S230` at Z=100, and so on.)
+3. **Preview check**: confirm that the **temperature**, **print speed**, and **cooling** settings match the intended values.
+4. **Observe and record**: score the overhang, stringing and bridging qualities according to the [Test Model Evaluation Guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg). Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed.
+
+### Flexible material procedure
+
+1. **Model selection**: select **Temperature Tower (Flexible)** model in **all-in-one.3mf**.
+2. **Slicer settings**: 
    - (flexible only) Set retraction length at 0.8 mm.
-   - After slicing, insert an `M104 Sxx` command every 50 layers to lower the temperature by 10 °C. (For example, if the highest PLA print temperature is 250 °C, add `M104 S240` at layer Z=50, `M104 S230` at Z=100, and so on.)
-2. **Preview check**: After slicing, confirm that the **temperature**, **print speed**, and **cooling** settings match the intended values.
-3. **Observe and record**: 
-   - For rigid materials: if there exists a temperature band, where overhang, stringing and bridging qualities are best among all bands, record this temperature as the nozzle temperature. If several temperatures perform equally well, choose the highest one to preserve mechanical strength.
-   - For flexible materials: if all temperature bands show equally bad stringing quality (or surface defects), adjust retraction length within 0.4-1.2 mm. Typically, by reducing retraction length, surface defects can be mitigated; by increasing retraction length, stringing can be mitigated.
+   - After slicing, insert an `M104 Sxx` command every 50 layers to lower the temperature by 10 °C. 
+3. **Preview check**: confirm that the **temperature**, **print speed**, and **cooling** settings match the intended values.
+4. **Observe and record**: score the overhang, stringing and bridging qualities according to the [Test Model Evaluation Guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg). Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed. If all temperature bands show equally bad stringing quality (or surface defects), adjust retraction length within 0.4-1.2 mm. Typically, by reducing retraction length, surface defects can be mitigated; by increasing retraction length, stringing can be mitigated.
 
 ## Process record
 
 Mark the temperature value on the selected temperature band, and take a picture from the mark side.
 
-![Temperature tower process record example picture.](assets/temperature-twoer.png){height=3in}
+![Temperature tower process record example picture.](assets/temperature-twoer.png){width=50%}
