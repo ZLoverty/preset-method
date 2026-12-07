@@ -2873,6 +2873,24 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_36a831b8fa43eaf2b4e7",
+      "language": "zh-CN",
+      "source_key": "sha256:d20cab297d4a3bb0f37644e78fbf359a6fda31fb6c2a6305e3253d3cf0b7b7d2",
+      "source": "Rigid material procedure",
+      "target": "刚性材料操作步骤",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-d5cb051ada02ca6de688",
+      "source_placeholders": [],
+      "created_at": "2026-12-07T01:41:16Z",
+      "updated_at": "2026-12-07T01:41:16Z",
+      "reviewed_at": "2026-12-07T01:41:16Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_3761004059c36b71f306",
       "language": "zh-CN",
       "source_key": "sha256:7afe33bb9a3ab3f338becae4647b5c7be43f6bee5ea9ebfcd4d45318d53db7bc",
@@ -3448,6 +3466,57 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_40e124b949d75495dbb1",
+      "language": "zh-CN",
+      "source_key": "sha256:32c7124f9541828389fe0d341e9aac8fb70b2e9fa46adcf1e19a913f098580ed",
+      "source": "[[[fmt:0]]]Preview check[[[/fmt:0]]]: confirm that the [[[fmt:1]]]temperature[[[/fmt:1]]], [[[fmt:2]]]print speed[[[/fmt:2]]], and [[[fmt:3]]]cooling[[[/fmt:3]]] settings match the intended values.",
+      "target": "[[[fmt:0]]]预览检查[[[/fmt:0]]]：确认[[[fmt:1]]]温度[[[/fmt:1]]]、[[[fmt:2]]]打印速度[[[/fmt:2]]]和[[[fmt:3]]]冷却[[[/fmt:3]]]设置符合预期。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-07e990b37577b84f4f41",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:35Z",
+      "updated_at": "2026-12-07T01:39:35Z",
+      "reviewed_at": "2026-12-07T01:39:35Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_41f059916a362233d8bb",
       "language": "zh-CN",
       "source_key": "sha256:2d2abd9a67b4cbdab999cf8839315fa78b65278e62451d91021f1a912d17dfe1",
@@ -3819,6 +3888,49 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_4aa7d586c3822dca5e25",
+      "language": "zh-CN",
+      "source_key": "sha256:ee3b8b2cdcc1d1ed029180d893c061232e85a20d06dc40a97421eff3725aab6d",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]Temperature Tower (Rigid)[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在[[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]]中选择[[[fmt:1]]]温度塔（刚性）[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-12ac11ae792525a399e7",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:41:22Z",
+      "updated_at": "2026-12-07T01:41:22Z",
+      "reviewed_at": "2026-12-07T01:41:22Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_4ae6df9fb9db1949d203",
       "language": "zh-CN",
       "source_key": "sha256:b85820c0ccb844cf2e11b0d0b473a86f904e804e0160e9a8c6e9a767a617115c",
@@ -3999,6 +4111,47 @@
       "created_at": "2026-10-15T09:02:40Z",
       "updated_at": "2026-10-15T09:02:40Z",
       "reviewed_at": "2026-10-15T09:02:40Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_4e094b158140f925bfd5",
+      "language": "zh-CN",
+      "source_key": "sha256:e0b436a43d6eaac392fdb9720216c07bf9937fb994c0e97edc5b745df8c233c3",
+      "source": "[[[image:0]]]Temperature tower slicer preview and printed.[[[/image:0]]]",
+      "target": "[[[image:0]]]温度塔切片预览及打印成品。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-2d44c4ac2382e0ad8a42",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "3af299f755c37109e63ae44590ee41c9594a352d0e19cad787356f520f0b302a",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "80%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/temperature-tower-ga.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:16Z",
+      "updated_at": "2026-12-07T01:39:16Z",
+      "reviewed_at": "2026-12-07T01:39:16Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -4649,6 +4802,125 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_58bf32a4faa0dcf53544",
+      "language": "zh-CN",
+      "source_key": "sha256:6c4723eab6c6ec10cd55d2a41f34dad565b4059d61f1a85ce8f5e0d2f132f42a",
+      "source": "[[[fmt:0]]]Slicer settings[[[/fmt:0]]]: after slicing, insert an [[[p:1]]] command every 50 layers to lower the temperature by 10 °C. (For example, if the highest PLA print temperature is 250 °C, add [[[p:2]]] at layer Z=50, [[[p:3]]] at Z=100, and so on.)",
+      "target": "[[[fmt:0]]]切片设置[[[/fmt:0]]]：切片后，每50层插入一条[[[p:1]]]命令，将温度降低10 °C。（例如，如果PLA的最高打印温度为250 °C，则在Z=50层添加[[[p:2]]]，在Z=100层添加[[[p:3]]]，依此类推。）",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-05b855bb09e210099c0b",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[p:1]]]",
+          "kind": "p",
+          "payload_hash": "f16112d0b215adcef506d46dc75705f35a14986f680fcd326b15f496f99d505c",
+          "payload": {
+            "t": "Code",
+            "c": [
+              [
+                "",
+                [],
+                []
+              ],
+              "M104 Sxx"
+            ]
+          }
+        },
+        {
+          "token": "[[[p:2]]]",
+          "kind": "p",
+          "payload_hash": "770db740ce370f566a2beea9554d467fbc5bb2d3d4e7bf26f2c1a9cac2c432ac",
+          "payload": {
+            "t": "Code",
+            "c": [
+              [
+                "",
+                [],
+                []
+              ],
+              "M104 S240"
+            ]
+          }
+        },
+        {
+          "token": "[[[p:3]]]",
+          "kind": "p",
+          "payload_hash": "b7b68ef92a0eaa2f8d436498b60f2fb93b2a8eab5d8aa6505732094b16b247b7",
+          "payload": {
+            "t": "Code",
+            "c": [
+              [
+                "",
+                [],
+                []
+              ],
+              "M104 S230"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:51Z",
+      "updated_at": "2026-12-07T01:39:51Z",
+      "reviewed_at": "2026-12-07T01:39:51Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_58f7dfc43da51a355afa",
+      "language": "zh-CN",
+      "source_key": "sha256:7ae51302a5a22031e195f362b72503bc1b4aca6e3c988f8b45e8bd119ad62226",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: score the overhang, stringing and bridging qualities according to the [[[link:1]]]Test Model Evaluation Guide[[[/link:1]]]. Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed. If all temperature bands show equally bad stringing quality (or surface defects), adjust retraction length within 0.4-1.2 mm. Typically, by reducing retraction length, surface defects can be mitigated; by increasing retraction length, stringing can be mitigated.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：根据[[[link:1]]]测试模型评估指南[[[/link:1]]]对悬垂、拉丝和桥接质量进行评分。选择总体评分最高的温度。如果多个温度表现相当，则选择最高的温度，以保持机械强度和打印速度。如果所有温度区间的拉丝质量（或表面缺陷）同样差，则在0.4-1.2 mm范围内调整回抽距离。通常，减小回抽距离可以减轻表面缺陷；增大回抽距离可以减轻拉丝。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-a7155f2484bf426e47a6",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[link:1]]]",
+          "kind": "link",
+          "payload_hash": "106540bf5a734eede83d33b5dbc071f82f8a82e61b0cb468de725b8f5b5790da",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:08Z",
+      "updated_at": "2026-12-07T01:39:08Z",
+      "reviewed_at": "2026-12-07T01:39:08Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_59b0aeb33eb066a1a089",
       "language": "zh-CN",
       "source_key": "sha256:4b50b077eb4fbdacec05a33e0ecea22c1d6129140ab1e302bbc9dbf47569e9fb",
@@ -4698,6 +4970,24 @@
       "created_at": "2026-10-15T08:17:18Z",
       "updated_at": "2026-10-15T08:17:18Z",
       "reviewed_at": "2026-10-15T08:17:18Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
+      "record_id": "tm_5ca5c23463e492e8693e",
+      "language": "zh-CN",
+      "source_key": "sha256:77194e30563ec32d26b9838296c611c0e0a7e71a9b1e8bfbf046668e236504f4",
+      "source": "Flexible material procedure",
+      "target": "柔性材料操作步骤",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-1a1a398d5c5fbe297380",
+      "source_placeholders": [],
+      "created_at": "2026-12-07T01:41:33Z",
+      "updated_at": "2026-12-07T01:41:33Z",
+      "reviewed_at": "2026-12-07T01:41:33Z",
       "reviewer": "local-ui",
       "review_comment": null
     },
@@ -6231,6 +6521,50 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_7c97f5823e8b4c4f1dc2",
+      "language": "zh-CN",
+      "source_key": "sha256:fa469b45989184721321f584db5e64480444dd768d79500e7f9cb8730dd650cc",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: score the overhang, stringing and bridging qualities according to the [[[link:1]]]Test Model Evaluation Guide[[[/link:1]]]. Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：根据[[[link:1]]]测试模型评估指南[[[/link:1]]]对悬垂、拉丝和桥接质量进行评分。选择总体评分最高的温度。如果多个温度表现相当，则选择最高的温度，以保持机械强度和打印速度。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-0daa8f046b0affd93904",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[link:1]]]",
+          "kind": "link",
+          "payload_hash": "106540bf5a734eede83d33b5dbc071f82f8a82e61b0cb468de725b8f5b5790da",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:30Z",
+      "updated_at": "2026-12-07T01:39:30Z",
+      "reviewed_at": "2026-12-07T01:39:30Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_7ca05c36cd43cfa3cea1",
       "language": "zh-CN",
       "source_key": "sha256:c0c63d6828bf5ef1808089e67f303db5b6390ae042efcda5bbd64549a5a7687c",
@@ -7099,6 +7433,49 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_8e525fda3e83ab63afe1",
+      "language": "zh-CN",
+      "source_key": "sha256:33d41e899c3564232d91c7fcaefcf2b5ee1389fd4f478e228a71dad3b00206b6",
+      "source": "[[[fmt:0]]]Model selection[[[/fmt:0]]]: select [[[fmt:1]]]Temperature Tower (Flexible)[[[/fmt:1]]] model in [[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]].",
+      "target": "[[[fmt:0]]]模型选择[[[/fmt:0]]]：在[[[fmt:2]]]all-in-one.3mf[[[/fmt:2]]]中选择[[[fmt:1]]]温度塔（柔性）[[[/fmt:1]]]模型。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-a4bb290ba8336ceec545",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:2]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:41:11Z",
+      "updated_at": "2026-12-07T01:41:11Z",
+      "reviewed_at": "2026-12-07T01:41:11Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_90263db7cc6c4967bffa",
@@ -10329,6 +10706,47 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_da15af1a8688c7dadab4",
+      "language": "zh-CN",
+      "source_key": "sha256:705267f83eeac90265bd9bf7dbfa3f00a8ca4510ee36a354e64efc4a9bf62343",
+      "source": "[[[image:0]]]Temperature tower process record example picture.[[[/image:0]]]",
+      "target": "[[[image:0]]]温度塔过程记录示例图片。[[[/image:0]]]",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-6990788e7ac60a293610",
+      "source_placeholders": [
+        {
+          "token": "[[[image:0]]]",
+          "kind": "image",
+          "payload_hash": "4e713a5b1810765e23a8f72d6a549675691da2c84966c4e1f6c6a5d89fde337b",
+          "payload": {
+            "t": "Image",
+            "attr": [
+              "",
+              [],
+              [
+                [
+                  "width",
+                  "50%"
+                ]
+              ]
+            ],
+            "target": [
+              "assets/temperature-twoer.png",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:39:38Z",
+      "updated_at": "2026-12-07T01:39:38Z",
+      "reviewed_at": "2026-12-07T01:39:38Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_da5f9811e8af1a890292",
       "language": "zh-CN",
       "source_key": "sha256:3754b61ef4c3e3fd1a363648d755b1dc658e3fa93d2f4c75082047a489ed2df6",
@@ -10693,6 +11111,41 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_dff12479537b4bf96d08",
+      "language": "zh-CN",
+      "source_key": "sha256:9123e14ebedcbc911a44a51c46e246ed59022cc6a0ec661c2682225fcbb7f217",
+      "source": "After slicing, insert an [[[p:0]]] command every 50 layers to lower the temperature by 10 °C.",
+      "target": "切片后，每50层插入一条[[[p:0]]]命令，将温度降低10 °C。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-8cb88dfe3a1de9a1ca27",
+      "source_placeholders": [
+        {
+          "token": "[[[p:0]]]",
+          "kind": "p",
+          "payload_hash": "f16112d0b215adcef506d46dc75705f35a14986f680fcd326b15f496f99d505c",
+          "payload": {
+            "t": "Code",
+            "c": [
+              [
+                "",
+                [],
+                []
+              ],
+              "M104 Sxx"
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:41:45Z",
+      "updated_at": "2026-12-07T01:41:45Z",
+      "reviewed_at": "2026-12-07T01:41:45Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_dffff3833dea36690042",
@@ -11733,6 +12186,66 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_f503a69579ed468df052",
+      "language": "zh-CN",
+      "source_key": "sha256:71f0a0c182152bdd9213ddd0d27ea5e66b460805b73eaa70e9ddecf0a4673cce",
+      "source": "[[[fmt:0]]]Observe and record[[[/fmt:0]]]: examine the [[[fmt:1]]]internal crossing area[[[/fmt:1]]] for holes. If holes can be seen and are large (span multiple layers), mark it as NG. If no hole is found, mark it as G. If tiny and sporadic holes are found, mark it as either G or NG, based on marketing priorities (speed or quality). See [[[link:2]]]Test Model Evaluation Guide[[[/link:2]]] for examples of determining G or NG. The maximum speed G is taken as the max print speed. Convert the print speed to volumetric speed according to the [[[fmt:3]]]Volumetric Flow Calculation and Notes[[[/fmt:3]]] section, and record the max volumetric speed.",
+      "target": "[[[fmt:0]]]观察并记录[[[/fmt:0]]]：检查[[[fmt:1]]]内部交叉区域[[[/fmt:1]]]是否有孔洞。如果可以看到孔洞且孔洞较大（跨越多个层），则标记为 NG。如果未发现孔洞，则标记为 G。如果发现微小且零星的孔洞，则根据市场优先级（速度或质量）标记为 G 或 NG。[[[link:2]]]测试模型评估指南[[[/link:2]]]里可以找到判定 G 或 NG 的示例。将 G 的最大速度作为最大打印速度。根据[[[fmt:3]]]体积流量计算与说明[[[/fmt:3]]]部分将打印速度转换为体积速度，并记录最大体积速度。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-79ab2bf9c3f85ccbc713",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[link:2]]]",
+          "kind": "link",
+          "payload_hash": "106540bf5a734eede83d33b5dbc071f82f8a82e61b0cb468de725b8f5b5790da",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg",
+              ""
+            ]
+          }
+        },
+        {
+          "token": "[[[fmt:3]]]",
+          "kind": "format",
+          "payload_hash": "fbb370c48302ac8e430042567efec32ff084e06fba476761206550ae580b852b",
+          "payload": {
+            "t": "Emph"
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:41:00Z",
+      "updated_at": "2026-12-07T01:41:00Z",
+      "reviewed_at": "2026-12-07T01:41:00Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_f51e1d7ed991861cfc6e",
       "language": "zh-CN",
       "source_key": "sha256:b97ffd04544773bc27802d3be96a3d2404016874c005b4adb35cfc75233a5e5b",
@@ -11924,6 +12437,41 @@
       "reviewed_at": "2026-10-15T09:05:14Z",
       "reviewer": "batch-approve",
       "review_comment": "Batch approval of validated candidates"
+    },
+    {
+      "record_id": "tm_f756377d8375f19c6531",
+      "language": "zh-CN",
+      "source_key": "sha256:cfa038826c8b63233ce7ad1d3efeb5742d438a4ee6e38f7a24ca2e341dea443e",
+      "source": "Slicer settings: set [[[fmt:0]]]fan thresholds[[[/fmt:0]]] according to the results of the cooling calibration, and set [[[fmt:1]]]nozzle temperature[[[/fmt:1]]] in the filament profile to the highest printable temperature for the material.",
+      "target": "切片设置：根据冷却校准的结果设置[[[fmt:0]]]风扇阈值[[[/fmt:0]]]，并将线材配置中的[[[fmt:1]]]喷嘴温度[[[/fmt:1]]]设置为该材料可打印的最高温度。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-39c9e9608c6fdbf7aaef",
+      "source_placeholders": [
+        {
+          "token": "[[[fmt:0]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        },
+        {
+          "token": "[[[fmt:1]]]",
+          "kind": "format",
+          "payload_hash": "53b1fd889bd866d5b21c26ca3f546870658d50d0909805ae0856a01796853d91",
+          "payload": {
+            "t": "Strong"
+          }
+        }
+      ],
+      "created_at": "2026-12-07T01:41:31Z",
+      "updated_at": "2026-12-07T01:41:31Z",
+      "reviewed_at": "2026-12-07T01:41:31Z",
+      "reviewer": "local-ui",
+      "review_comment": null
     },
     {
       "record_id": "tm_f96df84143af0dc7ddc3",
