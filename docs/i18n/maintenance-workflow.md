@@ -9,7 +9,7 @@
 
 ## 最短工作流
 
-修改 `sop/` 后，必要时同步更新 `sop/pdf-order.txt`、术语表和 `.env` 中的 `PDF_VERSION`。然后创建运行目录：
+修改 `sop/` 后，必要时同步更新 `sop/pdf-order.txt`、术语表和 `.env` 中的 `PDF_VERSION`和`I18N_RUN_NAME`（后续命令可以省略`--run-name`参数）。然后创建运行目录：
 
 ```bash
 python scripts/i18n-workflow.py plan --run-name 2026-10-19
