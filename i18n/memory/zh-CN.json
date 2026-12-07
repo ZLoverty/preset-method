@@ -263,7 +263,7 @@
       "language": "zh-CN",
       "source_key": "sha256:a5d9de19ac0b217902a489835b593df67c9c2545497b49408cef1c4de239ff7f",
       "source": "Set [[[fmt:0]]]Max volumetric speed[[[/fmt:0]]] [[[p:1]]] to remove the slicer-side flow limit.",
-      "target": "将[[[fmt:0]]]最大体积流速[[[/fmt:0]]][[[p:1]]]设为该值，以移除切片软件侧的流量限制。",
+      "target": "将[[[fmt:0]]]最大体积流速[[[/fmt:0]]]设为[[[p:1]]]，以移除切片软件侧的流量限制。",
       "status": "approved",
       "context": {},
       "canonicalization_version": 1,
