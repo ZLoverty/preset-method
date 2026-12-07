@@ -1,4 +1,4 @@
-# Max Volumetric Speed (max-speed)
+# Max Volumetric Speed
 
 **Applicable to:**
 
