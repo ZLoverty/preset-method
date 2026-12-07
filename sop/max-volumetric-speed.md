@@ -36,7 +36,7 @@ For flexible materials, the grid sparse infill method often over estimates the m
 2. **Preview check**: slice the plate, confirm that 
    - **temperature**, **print speed** and **sparse infill line width**  match the intended values;
    - **infill** are set to grid, and that the **infill direction** is 90°.
-4. **Observe and record**: hold the printed sample up to a stable light source and examine the **internal crossing area** for light leaks. If light leaks through, mark that speed as NG.If no light leaks, mark it as G. The maximum speed that is G is taken as the max print speed. Convert the print speed to volumetric speed according to the *Volumetric Flow Calculation and Notes* section, and record the max volumetric speed.
+4. **Observe and record**: examine the **internal crossing area** for holes. If holes can be seen and are large (span multiple layers), mark it as NG. If no hole is found, mark it as G. If tiny and sporadic holes are found, mark it as either G or NG, based on marketing priorities (speed or quality). See [Test Model Evaluation Guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg) for examples of determining G or NG. The maximum speed G is taken as the max print speed. Convert the print speed to volumetric speed according to the *Volumetric Flow Calculation and Notes* section, and record the max volumetric speed.
 
 
 ### Flexible materials
