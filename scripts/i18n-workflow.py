@@ -136,12 +136,12 @@ def parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     command = sub.add_parser("plan", help="create translation jobs")
-    command.add_argument("--run-name")
+    command.add_argument("--run-name", default=env_value("I18N_RUN_NAME"))
     command.add_argument("--force", action="store_true")
     command.set_defaults(func=plan)
 
     command = sub.add_parser("run", help="call the configured translation provider")
-    command.add_argument("--run-name")
+    command.add_argument("--run-name", default=env_value("I18N_RUN_NAME"))
     command.add_argument("--model", default=env_value("I18N_MODEL"), required=not env_value("I18N_MODEL"))
     command.add_argument("--endpoint", default=env_value("I18N_ENDPOINT"))
     command.add_argument("--env-file", default=".env")
@@ -149,7 +149,7 @@ def parser() -> argparse.ArgumentParser:
 
     for name, function in (("check", check), ("review", review), ("import", import_drafts), ("build-check", build_check)):
         command = sub.add_parser(name)
-        command.add_argument("--run-name", required=True)
+        command.add_argument("--run-name", default=env_value("I18N_RUN_NAME"))
         if name == "review":
             command.add_argument("--port", type=int, default=8765)
         command.set_defaults(func=function)
