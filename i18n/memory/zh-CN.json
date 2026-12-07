@@ -4992,6 +4992,42 @@
       "review_comment": null
     },
     {
+      "record_id": "tm_5cd3ad1865819999da0d",
+      "language": "zh-CN",
+      "source_key": "sha256:f045f0bca57f7312a2f6c69dce20bb5a4be90aeb01110bba48eef477976d9388",
+      "source": "All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [[[link:0]]]a more detailed slicer operation guide[[[/link:0]]].",
+      "target": "所有校准都从基线开始。通常，切片软件内置的通用预设就是一个很好的基线（例如 Generic PLA、Generic ABS）。你将使用切片软件访问基线预设、修改参数并导出独立预设。更详细的切片软件操作指南，请参阅线材预设 Wiki [[[link:0]]]完整 Preset 导出方法[[[/link:0]]]。",
+      "status": "approved",
+      "context": {},
+      "canonicalization_version": 1,
+      "source_schema_version": 1,
+      "occurrence_id": "seg-bdeb55f264bca237ec6e",
+      "source_placeholders": [
+        {
+          "token": "[[[link:0]]]",
+          "kind": "link",
+          "payload_hash": "51a0e1c33c1a1ed2f5ba5a7d4fdfea568c0bdd5d80cd34de012a348a21ec79fd",
+          "payload": {
+            "t": "Link",
+            "attr": [
+              "",
+              [],
+              []
+            ],
+            "target": [
+              "https://jfpolymers.feishu.cn/wiki/Oyy1wNEYJiN0UIkHT6ic8OB5nVd",
+              ""
+            ]
+          }
+        }
+      ],
+      "created_at": "2026-12-07T02:55:54Z",
+      "updated_at": "2026-12-07T02:55:54Z",
+      "reviewed_at": "2026-12-07T02:55:54Z",
+      "reviewer": "local-ui",
+      "review_comment": null
+    },
+    {
       "record_id": "tm_5db5679c4ba61d2e3b9c",
       "language": "zh-CN",
       "source_key": "sha256:fa1e0b7ec9d6498c64f9b76527a42488615ac3985ccb45fcf5ba3676ea3f99ba",
@@ -8436,8 +8472,8 @@
       "record_id": "tm_a3e1a867eaa93d75eb5c",
       "language": "zh-CN",
       "source_key": "sha256:e0e76f0c33c2aee5fdf400ed7fc2a64814baa42892653c7704d5d83d2f9d921a",
-      "source": "All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [[[link:0]]]a more detailed slicer operation guide[[[/link:0]]],",
-      "target": "所有校准都从基线开始。通常，切片软件内置的通用预设是良好的基线（例如 Generic PLA、Generic ABS）。您将使用切片软件访问基线预设、修改参数并导出独立预设。在耗材参数开发方法知识库中可以找到[[[link:0]]]更详细的切片软件操作指南[[[/link:0]]]，",
+      "source": "All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [[[link:0]]]a more detailed slicer operation guide[[[/link:0]]].",
+      "target": "所有校准都从基线开始。通常，切片软件内置的通用预设是良好的基线（例如 Generic PLA、Generic ABS）。您将使用切片软件访问基线预设、修改参数并导出独立预设。在耗材参数开发方法知识库中可以找到[[[link:0]]]更详细的切片软件操作指南[[[/link:0]]]。",
       "status": "approved",
       "context": {},
       "canonicalization_version": 1,

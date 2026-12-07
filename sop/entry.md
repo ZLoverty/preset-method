@@ -25,6 +25,6 @@ We enforce a sequential order because each completed test locks in a baseline va
 
 ## Starting Point & Evaluation Guide
 
-All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [a more detailed slicer operation guide](https://jfpolymers.feishu.cn/wiki/Oyy1wNEYJiN0UIkHT6ic8OB5nVd), 
+All calibration starts from a baseline. Usually, the generic preset built into your slicer makes a good baseline (e.g., Generic PLA, Generic ABS). You will be using a slicer software to access the baseline preset, modify parameters and export standalone presets. See the Filament Preset Wiki for [a more detailed slicer operation guide](https://jfpolymers.feishu.cn/wiki/Oyy1wNEYJiN0UIkHT6ic8OB5nVd).
 
 In this test, you will be evaluating a number of printed models. See the Filament Preset Wiki for [a more detailed evaluation guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg).
