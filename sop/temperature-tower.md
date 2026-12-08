@@ -31,21 +31,10 @@ A model containing stringing, bridge and overhang is printed repeatedly at diffe
 
 ## Procedure
 
-### Rigid material procedure
-
 1. **Model selection**: select **Temperature Tower (Rigid)** model in **all-in-one.3mf**.
 2. **Slicer settings**: after slicing, insert an `M104 Sxx` command every 50 layers to lower the temperature by 10 °C. (For example, if the highest PLA print temperature is 250 °C, add `M104 S240` at layer Z=50, `M104 S230` at Z=100, and so on.)
 3. **Preview check**: confirm that the **temperature**, **print speed**, and **cooling** settings match the intended values.
 4. **Observe and record**: score the overhang, stringing and bridging qualities according to the [Test Model Evaluation Guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg). Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed.
-
-### Flexible material procedure
-
-1. **Model selection**: select **Temperature Tower (Flexible)** model in **all-in-one.3mf**.
-2. **Slicer settings**: 
-   - (flexible only) Set retraction length at 0.8 mm.
-   - After slicing, insert an `M104 Sxx` command every 50 layers to lower the temperature by 10 °C. 
-3. **Preview check**: confirm that the **temperature**, **print speed**, and **cooling** settings match the intended values.
-4. **Observe and record**: score the overhang, stringing and bridging qualities according to the [Test Model Evaluation Guide](https://jfpolymers.feishu.cn/wiki/A4U5w6rdhitZ8AkOvF2ckMrSnPg). Select the temperature with the highest overall score. If several temperatures perform equally well, choose the highest one to preserve mechanical strength and printing speed. If all temperature bands show equally bad stringing quality (or surface defects), adjust retraction length within 0.4-1.2 mm. Typically, by reducing retraction length, surface defects can be mitigated; by increasing retraction length, stringing can be mitigated.
 
 ## Process record
 
